@@ -20,6 +20,10 @@ export const journals=[
       "accent": "#e3b26b",
       "motif": "pulse"
     },
+    "coverImage": "https://library.ucc.edu.gh/sites/default/files/2021-03/The%20New.jpg",
+    "coverSource": "https://library.ucc.edu.gh/find-materials/databases",
+    "coverFallbackImage": "https://store.nejm.org/media/wysiwyg/ucc-nejm-products-print-wide-72.png",
+    "coverLabel": "Journal branding",
     "latestStatus": "verified",
     "currentStatus": "verified",
     "verifiedOn": "2026-12-11"
@@ -44,6 +48,10 @@ export const journals=[
       "accent": "#e07a3f",
       "motif": "rings"
     },
+    "coverImage": "https://pbs.twimg.com/media/F7tbAU2XoAAz8gU.jpg",
+    "coverSource": "https://x.com/TheLancet/status/1710060546454638969",
+    "coverFallbackImage": "https://ars.els-cdn.com/content/image/X01406736.jpg",
+    "coverLabel": "Representative cover",
     "latestStatus": "pending",
     "currentStatus": "pending",
     "verifiedOn": "2026-12-11"
@@ -68,6 +76,10 @@ export const journals=[
       "accent": "#9fc6e7",
       "motif": "grid"
     },
+    "coverImage": "https://www.bmj.com/sites/default/files/highwire/bmj/392/8482.cover-source.jpg",
+    "coverSource": "https://www.bmj.com/content/385/bmj.q1451",
+    "coverFallbackImage": "https://images.squarespace-cdn.com/content/v1/58b6c9bcbebafb6097d51307/1714555555845-GQ877GSKS29PPXX4ABW7/EliotWyatt_BMJ_Cover_Ultra_Processed.png",
+    "coverLabel": "Representative cover",
     "latestStatus": "verified",
     "currentStatus": "verified",
     "verifiedOn": "2026-12-11"
@@ -92,6 +104,10 @@ export const journals=[
       "accent": "#2d2a26",
       "motif": "lattice"
     },
+    "coverImage": "https://pbs.twimg.com/media/HCg8yS1WEAACK74.jpg",
+    "coverSource": "https://x.com/JAMA_current",
+    "coverFallbackImage": "",
+    "coverLabel": "Representative cover",
     "latestStatus": "verified",
     "currentStatus": "verified",
     "verifiedOn": "2026-12-11"
@@ -116,6 +132,10 @@ export const journals=[
       "accent": "#d8c27a",
       "motif": "waves"
     },
+    "coverImage": "https://cdn.duotrope.com/covers/6409-2605071532161.png",
+    "coverSource": "https://duotrope.com/magazine/annals-of-internal-medicine-6409",
+    "coverFallbackImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple122/v4/cb/41/45/cb414500-efbb-ce14-39ae-8ad80348eac9/AppIcon-0-0-1x_U007emarketing-0-0-0-10-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/512x512bb.jpg",
+    "coverLabel": "Representative cover",
     "latestStatus": "pending",
     "currentStatus": "pending",
     "verifiedOn": "2026-12-11"
@@ -140,6 +160,10 @@ export const journals=[
       "accent": "#c9a35a",
       "motif": "orbit"
     },
+    "coverImage": "https://images.ctfassets.net/o78em1y1w4i4/1DeIQvWShKnULbmNS5ugVe/921691004b2302f38ebfb6775caa5959/Mayo-Clinic-Proceedings-cover.png?fm=webp&q=75&w=572",
+    "coverSource": "https://www.elsevier.com/subject/medicine/mayo-clinic-family-of-journals",
+    "coverFallbackImage": "https://ars.els-cdn.com/content/image/X00256196.jpg",
+    "coverLabel": "Representative cover",
     "latestStatus": "pending",
     "currentStatus": "pending",
     "verifiedOn": "2026-12-11"
@@ -164,6 +188,10 @@ export const journals=[
       "accent": "#397c78",
       "motif": "grid"
     },
+    "coverImage": "https://pbs.twimg.com/media/HELi9VCaUAALZKE.jpg",
+    "coverSource": "https://x.com/NEJMEvidence/status/2036439533336846825",
+    "coverFallbackImage": "https://store.nejm.org/media/wysiwyg/evidence-products-print-wide-v3_2.png",
+    "coverLabel": "Publisher promotional image",
     "latestStatus": "verified",
     "currentStatus": "pending",
     "verifiedOn": "2026-12-11"
@@ -188,6 +216,10 @@ export const journals=[
       "accent": "#f2b84b",
       "motif": "cells"
     },
+    "coverImage": "https://www.aap.org/globalassets/catalogs/imagefile/p/e/peds-2yr-print-rev041624-lightbox.png",
+    "coverSource": "https://www.aap.org/Pediatrics-1",
+    "coverFallbackImage": "",
+    "coverLabel": "Publisher cover image",
     "latestStatus": "verified",
     "currentStatus": "verified",
     "verifiedOn": "2026-12-11"
@@ -212,6 +244,10 @@ export const journals=[
       "accent": "#e8b4c8",
       "motif": "rings"
     },
+    "coverImage": "https://adc.bmj.com/sites/default/files/highwire/archdischild/111/3.cover-source.jpg",
+    "coverSource": "https://adc.bmj.com/content/early/2025/12/23/archdischild-2025-329204",
+    "coverFallbackImage": "https://cf-images.eu-west-1.prod.boltdns.net/v1/static/2696240571001/ba536459-f1a9-43cd-a56b-7211cdfea69c/78c1595c-f0a9-41df-99cd-ac4858a01bff/1280x720/match/image.jpg",
+    "coverLabel": "Representative cover",
     "latestStatus": "verified",
     "currentStatus": "verified",
     "verifiedOn": "2026-12-11"
@@ -236,6 +272,10 @@ export const journals=[
       "accent": "#c86b4a",
       "motif": "waves"
     },
+    "coverImage": "https://pbs.twimg.com/profile_images/639754022228877312/mkfwCbC5.jpg",
+    "coverSource": "https://x.com/ActaPaediatrica",
+    "coverFallbackImage": "",
+    "coverLabel": "Journal branding",
     "latestStatus": "verified",
     "currentStatus": "verified",
     "verifiedOn": "2026-12-11"
@@ -260,6 +300,10 @@ export const journals=[
       "accent": "#7d1d22",
       "motif": "lattice"
     },
+    "coverImage": "https://munkschool.utoronto.ca/sites/default/files/styles/portrait_3_4_600/public/assets/media/images/2026-03/jama-pediatrics-1.png1773109804.jpg.jpg?itok=pjcTBIfQ",
+    "coverSource": "https://munkschool.utoronto.ca/research/child-poverty-trends-race-and-ethnicity-us-2022-2025",
+    "coverFallbackImage": "https://cdn.jamanetwork.com/images/logos/Pediatrics.png",
+    "coverLabel": "Journal branding",
     "latestStatus": "verified",
     "currentStatus": "verified",
     "verifiedOn": "2026-12-11"
@@ -284,6 +328,10 @@ export const journals=[
       "accent": "#f0cf8a",
       "motif": "orbit"
     },
+    "coverImage": "https://www.elsmediakits.com/sites/default/files/2022-02/X00223476.png",
+    "coverSource": "https://www.elsmediakits.com/specialty-audiences/perinatology-pediatrics-and-child-health/journal-pediatrics/ympd/2026",
+    "coverFallbackImage": "https://ars.els-cdn.com/content/image/X00223476.jpg",
+    "coverLabel": "Representative cover",
     "latestStatus": "pending",
     "currentStatus": "pending",
     "verifiedOn": "2026-12-11"
@@ -308,6 +356,10 @@ export const journals=[
       "accent": "#1f3a5f",
       "motif": "rings"
     },
+    "coverImage": "https://ars.els-cdn.com/content/image/X23524642.jpg",
+    "coverSource": "https://www.thelancet.com/journals/lanchi/home",
+    "coverFallbackImage": "https://pbs.twimg.com/media/GiDFjgpXcAAVM2Z.jpg",
+    "coverLabel": "Publisher cover",
     "latestStatus": "pending",
     "currentStatus": "pending",
     "verifiedOn": "2026-12-11"
@@ -332,6 +384,10 @@ export const journals=[
       "accent": "#7fc0b4",
       "motif": "cells"
     },
+    "coverImage": "https://media.springernature.com/w440/springer-static/cover-hires/journal/41390/98/7?q=95",
+    "coverSource": "https://www.nature.com/pr/",
+    "coverFallbackImage": "https://media.springernature.com/w440/springer-static/cover-hires/journal/41390/89/6",
+    "coverLabel": "Representative cover",
     "latestStatus": "verified",
     "currentStatus": "verified",
     "verifiedOn": "2026-12-11"
@@ -356,6 +412,10 @@ export const journals=[
       "accent": "#d64b3a",
       "motif": "orbit"
     },
+    "coverImage": "https://media.springernature.com/w464/springer-static/cover-hires/journal/41586/651/8104",
+    "coverSource": "https://www.nature.com/nature/subscribe",
+    "coverFallbackImage": "https://www.natureasia.com/cover-asset/nature/651/8107",
+    "coverLabel": "Representative cover",
     "latestStatus": "verified",
     "currentStatus": "verified",
     "verifiedOn": "2026-12-11"
@@ -380,6 +440,10 @@ export const journals=[
       "accent": "#f3c46b",
       "motif": "lattice"
     },
+    "coverImage": "https://www.science.org/cms/asset/43652e90-7420-4341-96fb-aa29f159e841/science.2026.394.issue-6829.largecover.jpg",
+    "coverSource": "https://www.science.org/toc/science/394/6829",
+    "coverFallbackImage": "https://pbs.twimg.com/media/HDOrDODW4AAqy_U.jpg",
+    "coverLabel": "Representative cover",
     "latestStatus": "verified",
     "currentStatus": "pending",
     "verifiedOn": "2026-12-11"
@@ -404,6 +468,10 @@ export const journals=[
       "accent": "#2d8f84",
       "motif": "cells"
     },
+    "coverImage": "https://pbs.twimg.com/media/HBiZbXMXIAAsvZ4.jpg",
+    "coverSource": "https://x.com/CellCellPress",
+    "coverFallbackImage": "https://ars.els-cdn.com/content/image/X00928674.jpg",
+    "coverLabel": "Representative cover",
     "latestStatus": "pending",
     "currentStatus": "pending",
     "verifiedOn": "2026-12-11"
@@ -428,6 +496,10 @@ export const journals=[
       "accent": "#b9d48a",
       "motif": "grid"
     },
+    "coverImage": "https://icb.szbl.ac.cn/uploadfiles/2026/05/20260528190547466.jpg?5bCB6Z2iLmpwZw=%3D",
+    "coverSource": "https://icb.szbl.ac.cn/ResearchDynamics/list.aspx",
+    "coverFallbackImage": "",
+    "coverLabel": "Representative cover",
     "latestStatus": "pending",
     "currentStatus": "verified",
     "verifiedOn": "2026-12-11"
@@ -452,6 +524,10 @@ export const journals=[
       "accent": "#e8845c",
       "motif": "pulse"
     },
+    "coverImage": "https://media.springernature.com/w440/springer-static/cover-hires/journal/41591/32/5?q=95",
+    "coverSource": "https://www.nature.com/nm/",
+    "coverFallbackImage": "https://media.springernature.com/w464/springer-static/cover-hires/journal/41591/32/3",
+    "coverLabel": "Representative cover",
     "latestStatus": "verified",
     "currentStatus": "verified",
     "verifiedOn": "2026-12-11"
@@ -476,6 +552,10 @@ export const journals=[
       "accent": "#8fd1c3",
       "motif": "helix"
     },
+    "coverImage": "https://media.springernature.com/w440/springer-static/cover-hires/journal/41588/58/4?q=95",
+    "coverSource": "https://www.nature.com/ng/",
+    "coverFallbackImage": "https://media.springernature.com/w440/springer-static/cover-hires/journal/41588/57/3",
+    "coverLabel": "Representative cover",
     "latestStatus": "verified",
     "currentStatus": "verified",
     "verifiedOn": "2026-12-11"
@@ -500,6 +580,10 @@ export const journals=[
       "accent": "#f2c35b",
       "motif": "helix"
     },
+    "coverImage": "https://www.science.org/cms/asset/20f93918-6f13-4c41-9cdd-04ce7373db78/stm.2026.18.issue-879.largecover.jpg",
+    "coverSource": "https://www.science.org/toc/stm/18/879",
+    "coverFallbackImage": "https://pbs.twimg.com/media/HCBn2TCWcAAxEFY.jpg",
+    "coverLabel": "Representative cover",
     "latestStatus": "pending",
     "currentStatus": "verified",
     "verifiedOn": "2026-12-11"
@@ -524,6 +608,10 @@ export const journals=[
       "accent": "#e9c46a",
       "motif": "orbit"
     },
+    "coverImage": "https://ars.els-cdn.com/content/image/X2214109X.jpg",
+    "coverSource": "https://www.thelancet.com/journals/langlo/home",
+    "coverFallbackImage": "",
+    "coverLabel": "Publisher cover",
     "latestStatus": "pending",
     "currentStatus": "pending",
     "verifiedOn": "2026-12-11"
@@ -548,6 +636,10 @@ export const journals=[
       "accent": "#1d4e5f",
       "motif": "waves"
     },
+    "coverImage": "https://pbs.twimg.com/media/G5aCxq0bsAAUUga.jpg",
+    "coverSource": "https://x.com/ICMRDELHI/status/1987920174020956539",
+    "coverFallbackImage": "",
+    "coverLabel": "Publisher promotional image",
     "latestStatus": "verified",
     "currentStatus": "verified",
     "verifiedOn": "2026-12-11"
@@ -572,6 +664,10 @@ export const journals=[
       "accent": "#962a4b",
       "motif": "rings"
     },
+    "coverImage": "https://czechrepublic.cochrane.org/sites/czechrepublic.cochrane.org/files/uploads/images/image/cochrane-library_0.png",
+    "coverSource": "https://czechrepublic.cochrane.org/news/cochrane-library-key-resource-evidence-based-medicine",
+    "coverFallbackImage": "",
+    "coverLabel": "Official resource branding",
     "latestStatus": "pending",
     "currentStatus": "pending",
     "verifiedOn": "2026-12-11"
